@@ -1,7 +1,12 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
-<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#7fb2f2"/><stop offset="1" stop-color="#2b5fe3"/></linearGradient>
-<pattern id="d" width="8" height="8" patternUnits="userSpaceOnUse"><rect width="3" height="3" fill="#fff" opacity=".28"/></pattern></defs>
-<rect width="64" height="64" rx="15" fill="url(#g)"/><rect width="64" height="64" rx="15" fill="url(#d)"/>
-<rect x="13" y="37" width="10" height="14" rx="3" fill="#fff"/><rect x="27" y="27" width="10" height="24" rx="3" fill="#fff"/><rect x="41" y="15" width="10" height="36" rx="3" fill="#fff"/>
-<rect x="41" y="15" width="10" height="10" rx="3" fill="#ee5f2b"/>
-</svg>
+<defs>
+<linearGradient id="g" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#1b46d6"/><stop offset=".55" stop-color="#1f8fd0"/><stop offset="1" stop-color="#19c487"/></linearGradient>
+<linearGradient id="s" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#fff" stop-opacity=".0"/><stop offset="1" stop-color="#fff" stop-opacity=".34"/></linearGradient>
+<clipPath id="c"><rect width="64" height="64" rx="15"/></clipPath>
+</defs>
+<g clip-path="url(#c)">
+<rect width="64" height="64" fill="url(#g)"/>
+<path d="M0 64V52h14V42h13V31h13V19h12V6h12v58z" fill="url(#s)"/>
+<path d="M11 50C27 49 40 41 49 17" fill="none" stroke="#fff" stroke-width="6.5" stroke-linecap="round"/>
+<circle cx="49.5" cy="15.5" r="7" fill="#b9ffd9"/><circle cx="49.5" cy="15.5" r="3" fill="#0f9e6a"/>
+</g></svg>
