@@ -1,0 +1,64 @@
+<!doctype html>
+<!--
+  Overview page template for the learn-anything study hub.
+  A small, complete example. Replace ALL content with the learner's own.
+  Keep: the nav (one link per subject page), the section ids, the classes. Keep hub.css and hub.js unchanged.
+  "Your method" must be written from the learner profile, in their words. Never leave it generic.
+-->
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Study hub | Overview</title><link rel="stylesheet" href="hub.css"></head>
+<body>
+<nav class="nav"><a href="index.template.html">Overview</a><a href="subject.template.html">Probability</a></nav>
+<div class="wrap">
+
+<h1>Study hub</h1>
+<p class="lead">Two exams in nine days. One page per subject. Start every study block on that subject's "How to think" section.</p>
+<div class="sub"><a href="#stand">Where you stand</a><a href="#targets">Honest targets</a><a href="#method">Your method</a><a href="#plan">Plan</a><a href="#files">Files</a></div>
+
+<h2 id="stand">Where you stand</h2>
+<p class="muted small">The bar is points already banked out of 100. Lines mark the overall score needed for each grade. Say where the cutoffs come from and what was assumed for ungraded work.</p>
+<div class="grid">
+
+<div class="card s2"><h3><a href="subject.template.html">Probability</a></h3>
+<span class="pill">Mon 14th, 09:00</span><span class="pill warn">hard for you</span>
+<div class="meter"><i style="width:31%"></i><b style="left:50%" data-l="C"></b><b style="left:70%" data-l="B"></b><b style="left:85%" data-l="A"></b></div>
+<p><b>Banked:</b> about 31. The final is 60%.</p>
+<table><tr><th>C</th><th>B</th><th>A</th></tr><tr><td>32%</td><td>65%</td><td>90%</td></tr></table>
+<p class="small"><b>The one question:</b> "Out of everything that could happen, what share is the thing I care about?"</p>
+<p class="small">One double-sided sheet allowed. Calculator rule unconfirmed.</p></div>
+
+<div class="card s3"><h3>Statistics</h3>
+<span class="pill">Thu 17th, 14:00</span><span class="pill ok">you like it</span>
+<p class="small muted">No grades yet, so this card shows the skill map.</p>
+<div class="skill" data-level="4"><span>Describing data</span></div>
+<div class="skill" data-level="3"><span>Confidence intervals</span></div>
+<div class="skill" data-level="2"><span>Hypothesis tests</span></div>
+<div class="skill" data-level="1"><span>Regression</span></div>
+<p class="small"><b>The one question:</b> "I only saw a sample. What can I honestly say about the whole?"</p></div>
+
+</div>
+
+<h2 id="targets">Honest targets</h2>
+<table><tr><th>Subject</th><th>Target needs</th><th>How realistic</th><th>What to aim for</th></tr>
+<tr><td>Probability</td><td>65% for a B</td><td>Realistic</td><td>The question types repeat every year. Secure the four template types first.</td></tr>
+<tr><td>Statistics</td><td>not yet known</td><td></td><td>Reach level 4 on every topic.</td></tr></table>
+
+<h2 id="method">Your method</h2>
+<div class="think"><h3>Big picture first</h3>
+<p>You said nothing sticks until you see what the subject is about. So every block starts with ten minutes on "How to think", until you can say the one question out loud.</p></div>
+<div class="think"><h3>The 15-minute box</h3>
+<p>You said past papers take you all day because you try to understand everything before writing. New rule: 5 minutes attempting with the template, then read the solution, then rewrite it from memory. When the timer rings, move on.</p></div>
+<div class="think"><h3>Papers start on day one</h3>
+<p>The first paper in each subject happens in its first block, not the night before.</p></div>
+
+<h2 id="plan">Plan</h2>
+<table class="plan"><tr><th>Day</th><th>Main blocks</th><th>Evening</th><th>Done</th></tr>
+<tr><td>Sat 12th</td><td>Probability: menu pass, then Paper 2024 with the 15-minute box.</td><td>Statistics: confidence intervals, 1 hour.</td><td><input type="checkbox" data-k="d12"></td></tr>
+<tr><td>Sun 13th</td><td>Probability: Paper 2023 timed and marked. Weak spots.</td><td>Read the sheet. Stop at 20:00.</td><td><input type="checkbox" data-k="d13"></td></tr>
+<tr><td>Mon 14th</td><td><b>Probability exam, 09:00.</b> Rest after.</td><td>Statistics: hypothesis tests.</td><td><input type="checkbox" data-k="d14"></td></tr></table>
+
+<h2 id="files">Files</h2>
+<ul class="files"><li><a href="../sheet/Cheat%20sheet.pdf">Probability cheat sheet</a> <span class="muted small">2 pages</span></li></ul>
+
+</div>
+<script src="hub.js"></script></body></html>

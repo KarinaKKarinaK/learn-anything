@@ -1,0 +1,153 @@
+<!doctype html>
+<!--
+  Subject page template for the learn-anything study hub.
+  This file is a small, complete example (intro probability) so you can see every component in use.
+  Replace ALL content with the learner's subject. Keep: the nav, the section ids, the order, the classes.
+  Set data-subject to s1..s6 for this subject's colour. Keep hub.css and hub.js unchanged.
+-->
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Probability | Study hub</title><link rel="stylesheet" href="hub.css"></head>
+<body data-subject="s2">
+<nav class="nav"><a href="index.html">Overview</a><a href="subject.template.html">Probability</a></nav>
+<div class="wrap">
+
+<h1>Probability</h1>
+<p class="lead">You cannot know what will happen. You can measure how likely each outcome is, and update that when you learn something.</p>
+<div class="sub"><a href="#exam">Exam facts</a><a href="#think">How to think</a><a href="#read">Read the question</a><a href="#topics">Topics</a><a href="#play">Widgets</a><a href="#papers">Papers</a><a href="#videos">Videos</a><a href="#exec">Exam execution</a><a href="#selftest">Self-test</a></div>
+
+<h2 id="exam">Exam facts</h2>
+<table>
+<tr><td>When</td><td>Date, start and end time</td></tr>
+<tr><td>Where</td><td>Room</td></tr>
+<tr><td>Allowed</td><td>What may be brought. Write "unconfirmed" if nobody has said.</td></tr>
+<tr><td>Coverage</td><td>Topics in, topics out</td></tr>
+<tr><td>Bring</td><td>Pens, ID, the sheet, a watch</td></tr>
+</table>
+<h3>Where you stand</h3>
+<p>Banked so far: about <b>31 of 100</b>. The final is worth 60%.</p>
+<div class="meter"><i style="width:31%"></i><b style="left:50%" data-l="C"></b><b style="left:70%" data-l="B"></b><b style="left:85%" data-l="A"></b></div>
+<table><tr><th>Target</th><th>Overall score</th><th>Needed on the final</th></tr>
+<tr><td>C</td><td>50</td><td>(50 − 31) / 0.6 = about 32%</td></tr>
+<tr><td>B</td><td>70</td><td>(70 − 31) / 0.6 = 65%</td></tr>
+<tr><td>A</td><td>85</td><td>(85 − 31) / 0.6 = 90%</td></tr></table>
+<p class="small muted">State where the cutoffs come from, and every assumption about ungraded work.</p>
+
+<h2 id="think">How to think about this subject</h2>
+<div class="think"><h3>The one question</h3>
+<p><b>"Out of everything that could happen, what share of it is the thing I care about?"</b></p>
+<p>Every topic is a way of counting that share when listing the outcomes one by one is too slow, or when new information shrinks the list.</p></div>
+<div class="think"><h3>One plain question per topic</h3>
+<ul>
+<li><b>Counting:</b> "How many outcomes are there, without listing them?" Multiply choices made in sequence; divide out orderings that do not matter.</li>
+<li><b>Conditional probability:</b> "I now know B happened. Among only those cases, how often does A happen?"</li>
+<li><b>Bayes' rule:</b> "I know how often the evidence appears when the cause is present. How likely is the cause, given the evidence?" Flip the condition.</li>
+<li><b>Expectation:</b> "If I repeated this many times, what would the average be?" Add up small yes-or-no pieces.</li>
+</ul></div>
+<div class="think"><h3>Ask these of any question, in order</h3>
+<ol>
+<li><b>What are the outcomes?</b> Write the sample space in one line and say whether the outcomes are equally likely.</li>
+<li><b>What is the event?</b> Write it as a set, or as "A given B".</li>
+<li><b>Does the question give information?</b> Words such as "given", "if we know", "among those" mean conditional.</li>
+<li><b>What does the marker want?</b> Define the events, state the rule, substitute, then answer in a sentence.</li>
+</ol></div>
+<h3>Why it matters to you</h3>
+<ul><li>Replace with two to four concrete links to what this learner cares about.</li></ul>
+<h3>The map</h3>
+<svg viewBox="0 0 720 150" role="img" aria-label="Counting feeds probability, which feeds conditional probability, Bayes' rule and expectation">
+<g font-family="inherit" font-size="14" fill="currentColor" stroke="currentColor">
+<g fill="none" stroke-width="1.5"><rect x="10" y="50" width="130" height="50" rx="10"/><rect x="190" y="50" width="130" height="50" rx="10"/><rect x="370" y="10" width="150" height="50" rx="10"/><rect x="370" y="90" width="150" height="50" rx="10"/><rect x="570" y="10" width="140" height="50" rx="10"/>
+<path d="M140 75H186M320 65L366 40M320 85L366 110M520 35H566"/></g>
+<g stroke="none" text-anchor="middle"><text x="75" y="80">Counting</text><text x="255" y="80">Probability</text><text x="445" y="40">Conditional</text><text x="445" y="120">Expectation</text><text x="640" y="40">Bayes' rule</text></g></g></svg>
+
+<h2 id="read">Read the question</h2>
+<table><tr><th>The question says</th><th>It is this type</th><th>First line to write</th></tr>
+<tr><td>"how many ways", "in how many orders"</td><td>Counting</td><td>"Choose ___ first (n ways), then ___ (m ways); by the product rule ..."</td></tr>
+<tr><td>"given that", "if we know", "among those who"</td><td>Conditional probability</td><td>"Let A = ___, B = ___. P(A | B) = P(A ∩ B) / P(B)."</td></tr>
+<tr><td>"tests positive", "what is the chance it really is"</td><td>Bayes' rule</td><td>"Let D = has it, T = tests positive. We want P(D | T)."</td></tr>
+<tr><td>"expected number of", "on average how many"</td><td>Expectation by indicators</td><td>"Let X<sub>i</sub> = 1 if ___, else 0. Then X = ΣX<sub>i</sub>."</td></tr>
+</table>
+
+<h2 id="topics">Topic by topic</h2>
+<h3>Bayes' rule</h3>
+<p><b>Idea.</b> A smoke alarm rings. Alarms ring for toast far more often than for fires, so most rings are not fires. Bayes' rule weighs how common the cause is against how often the evidence shows up without it.</p>
+<p><b>Formal.</b> P(D | T) = P(T | D) P(D) / [ P(T | D) P(D) + P(T | not D) P(not D) ]</p>
+<div class="tell">The question gives P(evidence | cause) and asks for P(cause | evidence).</div>
+<div class="tpl">Let D = ___ and T = ___. Given: P(D) = ___, P(T | D) = ___, P(T | not D) = ___.<br>
+By Bayes' rule, P(D | T) = P(T | D) P(D) / [P(T | D) P(D) + P(T | not D) P(not D)] = ___ / (___ + ___) = ___.<br>
+So the probability that ___ is ___.</div>
+<details><summary>Worked example: 1% have a condition, the test catches 90% of cases and wrongly flags 5% of healthy people. You test positive. How likely is it that you have it?</summary>
+<p>Let D = has it, T = positive. P(D) = 0.01, P(T | D) = 0.90, P(T | not D) = 0.05.</p>
+<p>P(D | T) = (0.90 × 0.01) / (0.90 × 0.01 + 0.05 × 0.99) = 0.009 / 0.0585 = 0.154.</p>
+<p>About 15%. Most positives come from the large healthy group.</p></details>
+<div class="trap">Answering with P(T | D) = 90%. That is the condition the wrong way round. Also forgetting the "not D" term in the denominator.</div>
+
+<h3>Expectation by indicators</h3>
+<p><b>Idea.</b> To find an average count, do not work out the whole distribution. Split the count into yes-or-no pieces and add their chances.</p>
+<p><b>Formal.</b> If X = X<sub>1</sub> + ... + X<sub>n</sub> then E[X] = E[X<sub>1</sub>] + ... + E[X<sub>n</sub>], whether or not the pieces are independent. For a 0/1 piece, E[X<sub>i</sub>] = P(X<sub>i</sub> = 1).</p>
+<div class="tell">"Expected number of ..." where the things being counted are many and similar.</div>
+<div class="tpl">Let X<sub>i</sub> = 1 if ___, and 0 otherwise, for i = 1..n. Then X = ΣX<sub>i</sub>.<br>
+E[X<sub>i</sub>] = P(X<sub>i</sub> = 1) = ___.<br>
+By linearity of expectation, E[X] = Σ E[X<sub>i</sub>] = n × ___ = ___.</div>
+<details><summary>Worked example: n people hand in their hats, which are returned at random. How many people get their own hat back, on average?</summary>
+<p>Let X<sub>i</sub> = 1 if person i gets their own hat. P(X<sub>i</sub> = 1) = 1/n.</p>
+<p>E[X] = n × (1/n) = 1, for any n.</p></details>
+<div class="trap">Thinking the pieces must be independent. Linearity needs no independence.</div>
+
+<h2 id="play">Widgets</h2>
+<div class="widget"><h3>Bayes' rule, with the working shown</h3>
+<p class="small muted">What to notice: lower the prior and watch the answer collapse, even with a good test.</p>
+<label>P(cause) <input id="by-p" type="number" step="0.001" min="0" max="1" value="0.01"></label>
+<label>P(evidence | cause) <input id="by-s" type="number" step="0.01" min="0" max="1" value="0.9"></label>
+<label>P(evidence | no cause) <input id="by-f" type="number" step="0.01" min="0" max="1" value="0.05"></label>
+<button id="by-go">Compute</button>
+<div class="out" id="by-out"></div></div>
+
+<h2 id="papers">Papers and materials</h2>
+<h3>Questions only (for timed runs)</h3>
+<ul class="files"><li><a href="../papers/Paper%202024%20(questions%20only).pdf">Paper 2024 (questions only)</a></li></ul>
+<h3>With solutions (for marking)</h3>
+<ul class="files"><li><a href="../papers/Paper%202024%20(solutions).pdf">Paper 2024 (solutions)</a></li></ul>
+<h3>Mock papers</h3>
+<ul class="files"><li><a href="../mocks/Mock%20paper%201%20(questions).pdf">Mock paper 1 (questions)</a> <span class="muted small">practice paper, not official</span></li></ul>
+<h3>Cheat sheet</h3>
+<ul class="files"><li><a href="../sheet/Cheat%20sheet.pdf">Cheat sheet</a></li></ul>
+
+<h2 id="videos">Videos</h2>
+<ul class="files"><li><a href="https://www.youtube.com/results?search_query=bayes+theorem+intuition">Bayes' theorem, intuition</a> <span class="pill">search</span> <span class="muted small">Watch before the Bayes block if the formula feels arbitrary.</span></li></ul>
+
+<h2 id="exec">Exam execution</h2>
+<ul>
+<li><b>First 10 minutes:</b> menu pass. For each question write its type and first line. Start with the one you recognise best.</li>
+<li><b>Time budget:</b> about one minute per mark. When the time for a question is up, move on.</li>
+<li><b>Free marks:</b> define the events, state the rule before using it, end with a sentence.</li>
+<li><b>Stuck:</b> write the sample space, look for "given", open the matching template.</li>
+</ul>
+<table class="plan">
+<tr><td>Day 1</td><td><label class="chk"><input type="checkbox" data-k="prob-d1-a">Read "How to think". Menu pass on one past paper.</label>
+<label class="chk"><input type="checkbox" data-k="prob-d1-b">That paper with the 15-minute box: 5 minutes with the template, read the solution, rewrite from memory.</label></td></tr>
+<tr><td>Day 2</td><td><label class="chk"><input type="checkbox" data-k="prob-d2-a">One past paper, timed, from the questions-only copy. Mark it.</label></td></tr>
+</table>
+
+<h2 id="selftest">Self-test</h2>
+<details><summary>Two cards are drawn from a standard deck without replacement. What is the probability both are aces?</summary><p>(4/52) × (3/51) = 1/221.</p></details>
+<details><summary>How many 2-person committees can be chosen from 5 people?</summary><p>C(5, 2) = 10. Order does not matter, so divide the 5 × 4 ordered choices by 2.</p></details>
+
+</div>
+<script src="hub.js"></script>
+<script>
+// Each widget: read inputs, validate, show the working the way a marker wants it written.
+function bayes(p, s, f) {
+  const num = s * p, den = s * p + f * (1 - p);
+  return { num, den, post: den === 0 ? NaN : num / den };
+}
+document.getElementById('by-go').addEventListener('click', () => {
+  const [p, s, f] = ['by-p', 'by-s', 'by-f'].map(id => Number(document.getElementById(id).value));
+  const out = document.getElementById('by-out');
+  if (![p, s, f].every(x => x >= 0 && x <= 1)) { out.textContent = 'Each value must be a probability between 0 and 1.'; return; }
+  const r = bayes(p, s, f);
+  out.textContent = isNaN(r.post) ? 'The evidence never occurs with these numbers, so the question has no answer.'
+    : `P(cause | evidence) = (${s} x ${p}) / (${s} x ${p} + ${f} x ${(1 - p).toFixed(4)})\n= ${r.num.toFixed(5)} / ${r.den.toFixed(5)}\n= ${r.post.toFixed(4)}`;
+});
+document.getElementById('by-go').click();
+</script>
+</body></html>
