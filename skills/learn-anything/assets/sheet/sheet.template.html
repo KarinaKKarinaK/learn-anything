@@ -1,0 +1,67 @@
+<!doctype html>
+<!--
+  Cheat sheet template for the learn-anything skill.
+  One <div class="page pN"> per printed side. Each page: a .bar header and a .cols container full of .b boxes.
+  Box colours: one class per topic (k1..k6) plus .t for tools. Templates add .tp (strong border).
+  Fit it with:  python3 scripts/fit_pages.py sheet.html --out sheet.pdf
+  The fit script sets --fs per page; do not hard-code font sizes on boxes.
+  Replace ALL content. This example shows each component once.
+-->
+<html lang="en"><head><meta charset="utf-8"><title>Cheat sheet</title>
+<style>
+@page{size:A4;margin:0}
+*{box-sizing:border-box}html,body{margin:0;padding:0}
+body{font-family:Helvetica,Arial,sans-serif;color:#000;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.page{--fs:7.5pt;width:210mm;height:297mm;padding:4.5mm 5mm 3.5mm;page-break-after:always;overflow:hidden;font-size:var(--fs);line-height:1.18}
+.page:last-child{page-break-after:auto}
+.bar{display:flex;justify-content:space-between;align-items:baseline;border-bottom:1.4pt solid #000;margin-bottom:1.1mm;padding-bottom:.5mm}
+.bar b{font-size:calc(var(--fs) + 3pt)}.bar span{font-size:calc(var(--fs) - .6pt)}
+.cols{column-count:3;column-gap:2.6mm;column-fill:auto;height:282mm}
+.b{border:.6pt solid #888;border-radius:1.2mm;padding:.7mm 1.1mm;margin:0 0 1.1mm;break-inside:auto;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.b h4{margin:-.7mm -1.1mm .6mm;padding:.4mm 1.1mm;font-size:calc(var(--fs) + .2pt);border-radius:1.1mm 1.1mm 0 0;break-after:avoid}
+.k1 h4{background:#d5efdb}.k2 h4{background:#d9e6fb}.k3 h4{background:#ffe7b8}.k4 h4{background:#f4d6d6}.k5 h4{background:#e6dcf7}.k6 h4{background:#cfeeee}.t h4{background:#e4e4e4}
+.tp{border:1pt solid #000}
+p{margin:.35mm 0;orphans:2;widows:2}ul,ol{margin:.3mm 0;padding-left:3.2mm}li{margin:.08mm 0}
+pre,code{font-family:Menlo,Courier,monospace;font-size:calc(var(--fs)*.85);background:#f3f3f3}
+pre{line-height:1.12;margin:.5mm 0;padding:.6mm .9mm;border-radius:.8mm;white-space:pre-wrap}
+table{border-collapse:collapse;width:100%;margin:.5mm 0}td,th{border:.5pt solid #999;padding:.2mm .6mm;text-align:left;vertical-align:top}th{background:#eee}
+.pw{background:#fff8dc;border-left:1.6pt solid #d9a400;padding:.3mm 1mm;margin:.4mm 0}
+pre,tr,li,.pw{break-inside:avoid}
+u{text-decoration:none;font-weight:700}
+.sw{border:.4pt solid #777;padding:0 .8mm;border-radius:.6mm;font-weight:700}
+</style></head><body>
+
+<div class="page p1"><div class="bar"><b>1. Topic A and topic B</b><span>Subject, exam date. Yellow = plain words. Black border = template.</span></div>
+<div class="cols">
+
+<div class="b t tp"><h4>Find it fast (colour = topic, black border = template to fill in)</h4>
+<p><span class="sw" style="background:#d5efdb">Topic A</span> <span class="sw" style="background:#d9e6fb">Topic B</span> <span class="sw" style="background:#e4e4e4">Tools</span></p>
+<p><b>keyword, keyword, "phrase from real questions"</b> → Topic A</p>
+<p><b>keyword, keyword</b> → Topic B</p>
+<p><b>No idea</b> → "Stuck?" box below.</p></div>
+
+<div class="b t tp"><h4>Stuck? Still write these (partial marks)</h4>
+<p>(1) Restate the input and the wanted output in your own symbols. (2) Name the method and the keyword that points to it. (3) A slow but correct method. (4) The no-answer case. Never leave a part blank.</p></div>
+
+<div class="b k1 tp"><h4>Template: question type (fill the blanks)</h4>
+<p><b>1.</b> "Let ___ be ___." <b>2.</b> "By ___, ___ = ___." <b>3.</b> "So ___."</p>
+<p><b>Marks:</b> what each line earns, from the marking scheme.</p></div>
+
+<div class="b k1"><h4>Concept</h4>
+<p class="pw">One plain sentence and an analogy.</p>
+<p><u>Formal:</u> the definition or formula in the course's notation.</p>
+<pre>worked example, small numbers
+step 1 ... step 2 ... answer</pre></div>
+
+<div class="b k2"><h4>Reference table</h4>
+<table><tr><th>Case</th><th>Use</th><th>Result</th></tr><tr><td>a</td><td>method</td><td>formula</td></tr></table></div>
+
+<div class="b k2"><h4>Could come up (new variant ⇒ first idea)</h4>
+<ul><li><b>Unseen variant</b> ⇒ the first thing to try.</li></ul></div>
+
+<div class="b t"><h4>Key phrases</h4><p>"Sentence that earns a mark on any question of this type."</p></div>
+<div class="b t"><h4>Common mistakes (check before moving on)</h4><p>Mistake one. Mistake two.</p></div>
+
+</div></div>
+
+</body></html>
