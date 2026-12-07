@@ -16,6 +16,8 @@ study-hub/
   <subject>.html one per subject, from subject.template.html
 ```
 
+The two templates are small, complete examples. Save them as `index.html` and one `<subject>.html` per subject, replace all of their content, and update the nav links on every page. The file links inside the templates are placeholders and will not resolve until you point them at the learner's real files.
+
 Rules:
 - No external CSS, JS, fonts or images. Vanilla JavaScript only, inline at the end of each page after `hub.js`.
 - Links to the learner's files are relative and URL-encoded (`%20` for spaces), so they open from disk.
