@@ -1,18 +1,18 @@
 <!doctype html>
 <!--
   Overview page template for the learn-anything study hub.
-  A small, complete example. Replace ALL content with the learner's own.
+  A small, complete example. Replace ALL content with the learner's own. The nav links with href="#" stand for subject pages you have not built in this example.
   Keep: the nav (one link per subject page), the section ids, the classes. Keep hub.css and hub.js unchanged.
   "Your method" must be written from the learner profile, in their words. Never leave it generic.
 -->
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Study hub | Overview</title><link rel="icon" type="image/svg+xml" href="favicon.svg"><link rel="stylesheet" href="hub.css"></head>
 <body>
-<nav class="nav"><a href="index.template.html">Overview</a><a href="subject.template.html">Probability</a></nav>
+<nav class="nav"><a href="index.template.html">Overview</a><a href="subject.template.html">Probability</a><a href="#">Statistics</a><a href="#">Linear algebra</a><a href="#">Algorithms</a></nav>
 <div class="wrap">
 
 <h1>Study hub</h1>
-<p class="lead">Two exams in nine days. One page per subject. Start every study block on that subject's "How to think" section.</p>
+<p class="lead">Four exams in nine days. One page per subject. Start every study block on that subject's "How to think" section.</p>
 <div class="sub"><a href="#stand">Where you stand</a><a href="#targets">Honest targets</a><a href="#method">Your method</a><a href="#plan">Plan</a><a href="#files">Files</a></div>
 
 <h2 id="stand">Where you stand</h2>
@@ -36,12 +36,30 @@
 <div class="skill" data-level="1"><span>Regression</span></div>
 <p class="small"><b>The one question:</b> "I only saw a sample. What can I honestly say about the whole?"</p></div>
 
+<div class="card s4"><h3>Linear algebra</h3>
+<span class="pill">Fri 18th, 09:00</span><span class="pill bad">most at risk</span>
+<div class="meter"><i style="width:22%"></i><b style="left:50%" data-l="C"></b><b style="left:70%" data-l="B"></b><b style="left:85%" data-l="A"></b></div>
+<p><b>Banked:</b> about 22. The final is 50%.</p>
+<table><tr><th>C</th><th>B</th><th>A</th></tr><tr><td>56%</td><td>96%</td><td>out of reach</td></tr></table>
+<p class="small"><b>The one question:</b> "What does this matrix do to space, and which directions does it leave alone?"</p>
+<p class="small">Closed book. No sheet allowed, so this one is drilled from memory.</p></div>
+
+<div class="card s1"><h3>Algorithms</h3>
+<span class="pill">Sat 19th, 13:00</span><span class="pill ok">your favourite</span>
+<div class="meter"><i style="width:58%"></i><b style="left:50%" data-l="C"></b><b style="left:70%" data-l="B"></b><b style="left:85%" data-l="A"></b></div>
+<p><b>Banked:</b> about 58. The final is 30%.</p>
+<table><tr><th>C</th><th>B</th><th>A</th></tr><tr><td>already there</td><td>40%</td><td>90%</td></tr></table>
+<p class="small"><b>The one question:</b> "How do I get the best answer without trying every possibility?"</p>
+<p class="small">Open book. Any printed material.</p></div>
+
 </div>
 
 <h2 id="targets">Honest targets</h2>
 <table><tr><th>Subject</th><th>Target needs</th><th>How realistic</th><th>What to aim for</th></tr>
 <tr><td>Probability</td><td>65% for a B</td><td>Realistic</td><td>The question types repeat every year. Secure the four template types first.</td></tr>
-<tr><td>Statistics</td><td>not yet known</td><td></td><td>Reach level 4 on every topic.</td></tr></table>
+<tr><td>Statistics</td><td>not yet known</td><td></td><td>Reach level 4 on every topic.</td></tr>
+<tr><td>Linear algebra</td><td>96% for a B</td><td>Hard</td><td>Secure the C at 56% first. Every point above that counts.</td></tr>
+<tr><td>Algorithms</td><td>40% for a B</td><td>Very likely</td><td>Aim past the B, at the A line.</td></tr></table>
 
 <h2 id="method">Your method</h2>
 <div class="think"><h3>Big picture first</h3>

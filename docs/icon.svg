@@ -1,12 +1,22 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
 <defs>
-<linearGradient id="g" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#1b46d6"/><stop offset=".55" stop-color="#1f8fd0"/><stop offset="1" stop-color="#19c487"/></linearGradient>
-<linearGradient id="s" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#fff" stop-opacity=".0"/><stop offset="1" stop-color="#fff" stop-opacity=".34"/></linearGradient>
 <clipPath id="c"><rect width="64" height="64" rx="15"/></clipPath>
+<linearGradient id="r" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#1d4fe0"/><stop offset=".5" stop-color="#18a6c9"/><stop offset="1" stop-color="#18c27e"/></linearGradient>
+<filter id="soft" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="2.1"/></filter>
+<filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="6"/></filter>
+<filter id="grain" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency="1.1" numOctaves="2" seed="7"/><feColorMatrix values="0 0 0 0 .08  0 0 0 0 .1  0 0 0 0 .14  0 0 0 .9 -.18"/></filter>
+<pattern id="ribs" width="2.6" height="64" patternUnits="userSpaceOnUse"><rect width="1.1" height="64" fill="#fff" opacity=".5"/><rect x="1.1" width=".5" height="64" fill="#0b1d3a" opacity=".07"/></pattern>
 </defs>
 <g clip-path="url(#c)">
-<rect width="64" height="64" fill="url(#g)"/>
-<path d="M0 64V52h14V42h13V31h13V19h12V6h12v58z" fill="url(#s)"/>
-<path d="M11 50C27 49 40 41 49 17" fill="none" stroke="#fff" stroke-width="6.5" stroke-linecap="round"/>
-<circle cx="49.5" cy="15.5" r="7" fill="#b9ffd9"/><circle cx="49.5" cy="15.5" r="3" fill="#0f9e6a"/>
+<rect width="64" height="64" fill="#f5f7f9"/>
+<circle cx="47" cy="17" r="15" fill="#35d79a" opacity=".75" filter="url(#glow)"/>
+<circle cx="16" cy="49" r="14" fill="#3f72f5" opacity=".6" filter="url(#glow)"/>
+<g filter="url(#soft)">
+<path d="M10 51C28 51 41 42 49 17" fill="none" stroke="url(#r)" stroke-width="11" stroke-linecap="round"/>
+<circle cx="49" cy="16" r="8.5" fill="#12b877"/>
+<path d="M14 30c8 4 16 3 23-3" fill="none" stroke="#2b6cf0" stroke-width="5" stroke-linecap="round" opacity=".55"/>
+</g>
+<rect width="64" height="64" fill="url(#ribs)"/>
+<rect width="64" height="64" filter="url(#grain)" opacity=".38"/>
+<rect x=".5" y=".5" width="63" height="63" rx="14.5" fill="none" stroke="#0b1d3a" stroke-opacity=".1"/>
 </g></svg>
