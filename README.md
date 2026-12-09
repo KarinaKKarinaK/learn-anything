@@ -1,4 +1,4 @@
-<p align="center"><img src="docs/icon.svg" width="72" alt=""></p>
+<p align="center"><img src="docs/icon.svg" width="72" alt="learn-anything icon"></p>
 <h1 align="center">learn-anything</h1>
 <p align="center"><b>A Claude skill that turns a pile of course material into a study system built for you.</b><br>
 It asks how you learn, shows you the big picture first, then builds what you need:<br>a topic breakdown, a cheat sheet, practice papers, a study site and a day plan.</p>
@@ -18,7 +18,7 @@ It asks how you learn, shows you the big picture first, then builds what you nee
 
 Most study tools hand you more material. The usual problem is different: you have the slides and the past papers, and still cannot tell what the subject is about or what a question is asking. So one past paper takes a whole day, and nothing sticks.
 
-This skill fixes that in a fixed order:
+This skill tackles that in a set order:
 
 1. **Big picture first.** It finds the one question your whole subject keeps asking, and one plain question per topic. Details start to stick once you have this.
 2. **How to read a question.** A table of "the question says this, so it is this type, so write this first line", built from your own past papers.
