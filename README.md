@@ -3,6 +3,8 @@
 <p align="center"><b>A Claude skill that turns a pile of course material into a study system built for you.</b><br>
 It asks how you learn, shows you the big picture first, then builds what you need:<br>a topic breakdown, a cheat sheet, practice papers, a study site and a day plan.</p>
 
+<p align="center"><a href="#install">Install</a> | <a href="#use">Use</a> | <a href="#what-you-get">What you get</a> | <a href="skills/learn-anything/assets/hub/">Example pages</a> | <a href="skills/learn-anything/SKILL.md">SKILL.md</a></p>
+
 <p align="center"><img src="docs/overview.png" alt="The study hub overview page: one card per subject with progress, targets and a skill map" width="860"></p>
 
 ## Why this exists
