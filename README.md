@@ -7,6 +7,13 @@ It asks how you learn, shows you the big picture first, then builds what you nee
 
 <p align="center"><img src="docs/overview.png" alt="The study hub overview page: one card per subject with progress, targets and a skill map" width="860"></p>
 
+## What it does
+
+1. **Asks how you learn.** A short intake: at most eight questions, in two rounds.
+2. **Reads your materials and finds the big picture.** Slides, notes and past papers become one plain question per topic.
+3. **Builds only what you pick.** Topic blocks, tutoring, a cheat sheet, practice papers, a study hub and a day plan.
+4. **Checks its own work.** Numbers are recomputed by script, and every build ends with a report of what was and was not verified.
+
 ## Why this exists
 
 Most study tools hand you more material. The usual problem is different: you have the slides and the past papers, and still cannot tell what the subject is about or what a question is asking. So one past paper takes a whole day, and nothing sticks.
