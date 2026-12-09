@@ -6,6 +6,7 @@ Back to the [README](../README.md).
 - [What you get](#what-you-get)
 - [It is built around you](#it-is-built-around-you)
 - [How a session goes](#how-a-session-goes)
+- [Example requests](#example-requests)
 - [Built to be trusted](#built-to-be-trusted)
 - [What is in the repo](#what-is-in-the-repo)
 - [Questions](#questions)
@@ -92,6 +93,19 @@ During any session you can say:
 | `quiz me` | Runs a short mixed review of earlier topics |
 | `save state` | Prints a compact block you can paste into a new session |
 | `resume from:` | Restores a saved block and continues |
+
+## Example requests
+
+Put your materials in a folder, start Claude there, and say what you want:
+
+- "Help me learn linear algebra from these notes."
+- "I have an exam in nine days. Here are the slides and three past papers."
+- "Make me a cheat sheet for this course. One double-sided A4 is allowed."
+- "Write two mock exams in the style of these past papers."
+- "Build me a study hub for my four finals."
+- "Quiz me on chapter 4."
+
+It works for any subject with material to learn from: mathematics, computer science, physics, chemistry, economics, law, medicine, languages, professional certifications. Calculation-heavy and proof-heavy subjects benefit most from the templates and the verified practice papers.
 
 ## Built to be trusted
 
