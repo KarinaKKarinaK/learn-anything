@@ -62,7 +62,7 @@ Rules:
 
 One block per topic, ordered by weight in the assessment (or by dependency when there is no exam). Every block has the same parts, in this order:
 
-1. **Idea:** one or two plain sentences and an analogy.
+1. **Idea:** one or two plain sentences and an analogy taken from the learner's own world (see "Analogies from the learner's world").
 2. **Formal statement:** the definition, theorem or formula, in the course's notation.
 3. **How to spot it:** the keywords or situation that signal this topic.
 4. **Answer template:** a fill-in-the-blank model answer in the wording a marker expects, with blanks where the specifics go. For calculations: the numbered steps in marking order.
@@ -116,3 +116,16 @@ And a stuck routine, for when the learner blanks:
 3. Open that topic's template and fill the blanks in order.
 4. If nothing fits, write a slow but correct method and say what it costs.
 5. Move to the next part.
+
+## Analogies from the learner's world
+
+A generic analogy explains. One from the learner's own world sticks. The profile lists what they work on, study and enjoy; use it.
+
+- **Pick the source on purpose.** For each topic, ask: which thing this learner already knows has the same shape? A backend developer gets queues and caches. A chess player gets search trees. A cook gets recipes and scaling. Someone strong in another subject gets a bridge from that subject.
+- **Map it part by part.** Say what each piece of the analogy stands for ("the waiter is the scheduler, the tables are the processes"). An analogy with no mapping is decoration.
+- **Say where it breaks.** Every analogy fails somewhere. One line on where, so it does not create a misconception.
+- **Then the formal version,** in the course's notation. The analogy is the way in. The exam answer is still written the course's way.
+- **Use it in breakdowns too.** The one question, the concept map labels, worked example scenarios and widget presets can all use their world. Exam-style practice questions keep the exam's own style.
+- **Vary the source.** Do not force every topic through one hobby. If nothing fits well, use a plain everyday analogy.
+- **Check it landed.** Ask the learner to explain the idea back without the analogy. Record analogies that worked or fell flat in the profile and reuse the good ones.
+- **Never invent facts about the learner.** Use only what memory or the learner says. If you are guessing at an interest, ask.

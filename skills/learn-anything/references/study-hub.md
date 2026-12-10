@@ -27,7 +27,7 @@ Rules:
 
 1. **Where you stand:** one card per subject with the exam date, a progress bar of points banked with lines at each grade cutoff, the score needed for each target, the one question, and what is allowed. In learn-a-topic mode, show the skill map bars here.
 2. **Honest targets:** a table of how realistic each target is and what to aim for.
-3. **Your method:** written from the learner profile. What makes things click for them, what blocks them, and the rules that follow (big picture first, the click loop, the time box for papers). Use their own words. This section is never generic.
+3. **Your method:** written from the learner profile, with examples and analogies drawn from what they work on and enjoy. What makes things click for them, what blocks them, and the rules that follow (big picture first, the click loop, the time box for papers). Use their own words. This section is never generic.
 4. **Plan:** the day-by-day table with tick boxes, matching the calendar if one was used.
 5. **Why the hard ones matter:** for subjects the learner dreads, a few concrete lines tying them to what the learner cares about.
 6. **Files:** links to cheat sheets and packs.

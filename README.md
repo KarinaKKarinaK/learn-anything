@@ -50,7 +50,9 @@ Widgets make the hard ideas move. Each one shows its working the way a marker wa
 
 ## It is built around you
 
-The skill starts with a short intake: at most eight questions, in two rounds.
+Before it asks anything, Claude reads what it already knows about you: memory, saved notes and earlier conversations. It looks for what you work on, what you study and what you enjoy, tells you what it found, and lets you correct it. Analogies and examples then come from your world. A backend developer gets queues and caches, a chess player gets search trees, a cook gets recipes. Each analogy is mapped part by part, says where it breaks, and is followed by the formal version.
+
+Then comes a short intake: at most eight questions, in two rounds. Questions that memory already answers are skipped.
 
 - What are you learning, and what does success look like?
 - When is the deadline, and what materials do you have?

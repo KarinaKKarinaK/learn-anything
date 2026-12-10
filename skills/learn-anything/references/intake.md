@@ -2,6 +2,23 @@
 
 Ask before you build. The answers decide the mode, the deliverables, the tone and the plan.
 
+## Before you ask: use what you already know
+
+If you have a memory of this learner (a memory feature, saved notes or instruction files, earlier conversations, or the folder you are working in), read it before asking anything. Look for:
+
+- **What they usually work on or study:** their field, job, projects, tools, other courses.
+- **What they are interested in:** hobbies, sports, games, music, topics they keep coming back to.
+- **How they like things explained:** preferences and corrections they have given before.
+- **What they already know well:** subjects they are strong in, which make good bridges to the new one.
+
+Then:
+
+- Tell the learner in one or two lines what you found and plan to use ("I see you work on web backends and play chess, so I will use those for examples"). Let them correct or remove anything.
+- Skip intake questions the memory already answers.
+- If there is no memory, or it says nothing useful, ask question 8 properly. It is then the only source for this.
+- Use only what helps teaching. Leave out anything sensitive (health, money, relationships, other people) even if it is in memory.
+- Memory can be out of date. If the learner corrects it, the learner is right.
+
 ## How to ask
 
 - If a structured question tool is available (for example a multiple-choice question dialog), use it: at most two rounds of up to four questions. Offer concrete options and always allow a free-text answer.
@@ -21,7 +38,7 @@ Ask before you build. The answers decide the mode, the deliverables, the tone an
 5. **What has worked before.** Think of a time something finally clicked. What made it click? (An example, a picture, the big picture, doing problems, explaining it to someone.)
 6. **What gets in the way.** Where do you usually lose time or give up? (Cannot tell what a question wants, slow on past papers, forget formulas, start too late, anxiety, boredom.)
 7. **Time.** Hours per day you can really give, and fixed commitments to plan around.
-8. **Feelings about the subject.** Which parts do you like or find easy, and which do you dread? What do you care about that this subject could connect to?
+8. **Feelings about the subject.** Which parts do you like or find easy, and which do you dread? What do you care about, work on or enjoy outside this subject that it could connect to?
 
 ## Exam mode only
 
@@ -49,6 +66,8 @@ Save the profile as `learner-profile.md` in the learner's study folder so later 
 - What gets in the way:
 - Time per day and fixed commitments:
 - Likes / dreads / what they care about:
+- Their world (work, projects, interests, strong subjects) and where each came from (memory or the learner):
+- Analogies that worked / fell flat:
 - Exam rules (format, allowed, coverage). Unknowns marked "unconfirmed":
 - Grade weights, scores so far, target:
 ```
@@ -65,6 +84,8 @@ Save the profile as `learner-profile.md` in the learner's study folder so later 
 | "Slow on past papers" | Enforce the time box rule from the first paper |
 | "Forget formulas" | Cheat sheet early (if allowed), spaced self-tests if not |
 | "Start too late" | Short daily blocks from today; first paper in the first session |
+| Works in or loves a field (code, music, sport, cooking, finance) | Analogies, examples and widget presets come from that field first |
+| Strong in another subject | Bridge from it: "this is the same idea as X, with one change" |
 | Dreads a topic | Show why it matters to what they care about; schedule it early in the day and in small daily doses |
 | Likes a topic | Use it to bank reliable marks; do not over-schedule it |
 | No materials | Say plainly that everything will come from general knowledge, and ask for a syllabus or topic list |

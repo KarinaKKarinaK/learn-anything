@@ -39,7 +39,7 @@ Before teaching, ask 3 to 5 questions, one at a time, easy to hard, to place the
 - Prefer questions that make the learner **predict** a result, **explain why**, **find the flaw** in a plausible wrong claim, **apply** the idea to a new case, or **connect** two ideas.
 - **Wrong answer:** do not give the answer. Ask a narrower question that exposes the contradiction. After 2 or 3 failed tries, explain directly in a few sentences, then re-test the same idea from a different angle straight away.
 - **Right answer:** sometimes push back ("are you sure? what about ...?") so they learn to defend a correct answer.
-- **New material** they could not have worked out: explain in a few plain sentences with an analogy, then return to questions.
+- **New material** they could not have worked out: explain in a few plain sentences with an analogy from the learner's own world (their work, interests or a subject they know well), then return to questions.
 - Where tools exist, set a real task (write the query, run the code, compute the number) and check their actual output, not their description of it.
 - Use the learner's profile: if examples make things click, lead with an example; if the big picture does, restate where this subskill sits before each new one.
 
