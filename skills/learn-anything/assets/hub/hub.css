@@ -70,7 +70,7 @@ ul,ol{padding-left:22px}li{margin:5px 0}li::marker{color:var(--muted)}
 .pill.bad{background:color-mix(in srgb,var(--bad) 14%,transparent);color:var(--bad)}
 
 /* progress: points banked, with C / B / A lines */
-.meter{position:relative;height:10px;background:var(--hair);border-radius:99px;margin:34px 0 14px}
+.meter{position:relative;height:10px;background:var(--hair);border-radius:99px;margin:34px 0 22px}
 .meter i{position:absolute;left:0;top:0;bottom:0;background:var(--accent);border-radius:99px}
 .meter b{position:absolute;top:-5px;bottom:-5px;width:2px;border-radius:2px;background:var(--fg)}
 .meter b::after{content:attr(data-l);position:absolute;top:-21px;left:-5px;font-size:12.5px;font-weight:700}
@@ -124,6 +124,15 @@ details>*:last-child{margin-bottom:16px}
 .widget button.ghost{background:transparent;color:var(--fg);border-color:var(--line)}
 .widget .out{margin-top:12px;font-family:var(--mono);font-size:13.5px;line-height:1.55;white-space:pre-wrap}
 .widget svg{max-width:100%;height:auto}.widget table{font-size:14px}
+
+/* breathing room inside widgets: controls, drawings and output never touch */
+.widget{padding:24px 26px;margin:28px 8px}
+.widget input,.widget select,.widget button,.widget textarea{margin:5px 8px 5px 0;vertical-align:middle}
+.widget textarea{vertical-align:top;padding:10px 12px;line-height:1.5}
+.widget label:not(.chk){display:inline-block;margin:4px 12px 4px 0}
+.widget svg,.widget canvas{display:block;margin:16px 0}
+.widget .out{margin-top:16px}.widget .out:empty{margin:0}
+.widget table{margin:16px 0}
 
 /* files, plans */
 .files{list-style:none;padding:0;margin:10px 0;background:var(--card);border-radius:14px;box-shadow:0 0 0 1px var(--line)}
