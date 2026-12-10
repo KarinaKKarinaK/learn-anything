@@ -5,14 +5,14 @@
 --bg:#e9eff6;--card:#fff;--fg:#171b22;--muted:#5d6675;--line:#d5deea;--hair:#e6ecf3;
 --accent:#2b5fe3;--accent-bg:#e3ebfd;--ember:#ee5f2b;--ok:#1d8a55;--warn:#a86a12;--bad:#c53a2c;
 --think:#f3ece1;--think-line:#ee5f2b;--tpl:#f4f7fb;--frame:rgba(255,255,255,.58);--frame-line:rgba(255,255,255,.9);
---band-a:#6ea4ea;--band-b:#cfe1f5;--shadow:0 1px 2px rgba(23,40,70,.06),0 12px 32px -12px rgba(23,40,70,.18);
+--band-a:#6ea4ea;--band-b:#cfe1f5;--sq:rgba(255,255,255,.5);--sq2:rgba(255,255,255,.24);--sq3:rgba(255,255,255,.14);--glow:rgba(255,255,255,.45);--band-o:.8;--shadow:0 1px 2px rgba(23,40,70,.06),0 12px 32px -12px rgba(23,40,70,.18);
 --s1:#2b5fe3;--s2:#7a55d8;--s3:#1d8a55;--s4:#d8492f;--s5:#b7791f;--s6:#0f8a94;
 --display:Optima,"Optima Nova",Candara,"Gill Sans",sans-serif;--text:"Avenir Next",Avenir,"Helvetica Neue",Helvetica,Arial,sans-serif;--mono:ui-monospace,"SF Mono",Menlo,Consolas,monospace}
 @media (prefers-color-scheme:dark){:root{
 --bg:#11151c;--card:#1a2029;--fg:#e9edf3;--muted:#9aa5b5;--line:#2c3542;--hair:#252d39;
 --accent:#7ea6ff;--accent-bg:#1b2a47;--ember:#ff8a5c;--ok:#5fd596;--warn:#e3b257;--bad:#ff8273;
 --think:#262019;--tpl:#151b24;--frame:rgba(255,255,255,.04);--frame-line:rgba(255,255,255,.08);
---band-a:#1f3f73;--band-b:#152235;--shadow:0 1px 2px rgba(0,0,0,.4),0 12px 32px -12px rgba(0,0,0,.6)}}
+--band-a:#1f3f73;--band-b:#152235;--sq:rgba(255,255,255,.09);--sq2:rgba(255,255,255,.045);--sq3:rgba(255,255,255,.03);--glow:rgba(255,255,255,.06);--band-o:.7;--shadow:0 1px 2px rgba(0,0,0,.4),0 12px 32px -12px rgba(0,0,0,.6)}}
 /* one header tint per subject: <body data-subject="s1"> ... "s6" */
 body[data-subject="s2"]{--band-a:#9a7fe6;--band-b:#ded6f6}
 body[data-subject="s3"]{--band-a:#62b98c;--band-b:#d3ecdf}
@@ -24,12 +24,12 @@ body[data-subject="s6"]{--band-a:#5fb9c2;--band-b:#d2ecee}
 *{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:110px}
 body{margin:0;padding-top:10px;position:relative;background:var(--bg);color:var(--fg);font:16.5px/1.6 var(--text);-webkit-font-smoothing:antialiased}
 /* the one loud thing: a dithered sky behind the page title */
-body::before{content:"";position:absolute;left:0;right:0;top:0;height:380px;z-index:-1;
+body::before{content:"";position:absolute;left:0;right:0;top:0;height:380px;z-index:-1;opacity:var(--band-o);
 background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .1  0 0 0 0 .12  0 0 0 0 .18  0 0 0 .4 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E") 0 0/220px 220px,
-conic-gradient(from 270deg at 4px 4px,rgba(255,255,255,.8) 90deg,transparent 0) 0 0/10px 10px,
-conic-gradient(from 270deg at 4px 4px,rgba(255,255,255,.38) 90deg,transparent 0) 5px 5px/10px 10px,
-conic-gradient(from 270deg at 10px 10px,rgba(255,255,255,.22) 90deg,transparent 0) 0 0/40px 40px,
-radial-gradient(60% 90% at 78% 10%,rgba(255,255,255,.7),transparent 70%),
+conic-gradient(from 270deg at 4px 4px,var(--sq) 90deg,transparent 0) 0 0/10px 10px,
+conic-gradient(from 270deg at 4px 4px,var(--sq2) 90deg,transparent 0) 5px 5px/10px 10px,
+conic-gradient(from 270deg at 10px 10px,var(--sq3) 90deg,transparent 0) 0 0/40px 40px,
+radial-gradient(60% 90% at 78% 10%,var(--glow),transparent 70%),
 linear-gradient(180deg,var(--band-a),var(--band-b) 62%,var(--bg));
 -webkit-mask-image:linear-gradient(#000 55%,transparent);mask-image:linear-gradient(#000 55%,transparent)}
 .wrap{max-width:940px;margin:0 auto;padding:0 24px 120px}
